@@ -10,7 +10,7 @@
 | Phase | Name | Goal | Requirements | Status |
 |-------|------|------|--------------|--------|
 | 1 | Critical Fixes | Make existing functionality work correctly | FIX-01 through FIX-05 | Planned |
-| 2 | Documentation Restructure | Consolidate 7 docs into 3 focused docs | DOC-01 through DOC-08 | Pending |
+| 2 | Documentation Restructure | Consolidate 7 docs into 3 focused docs | DOC-01 through DOC-08 | Planned |
 | 3 | Example Workflows | Provide working examples to learn from | EX-01, EX-02 | Pending |
 | 4 | Polish | Final cleanup and verification | POL-01 through POL-04 | Pending |
 
@@ -47,6 +47,12 @@ Plans:
 ## Phase 2: Documentation Restructure
 
 **Goal:** Consolidate 7 overlapping docs into 3 focused docs. README for entry, CLAUDE.md for AI instructions, REFERENCE.md for deep dive.
+
+**Plans:** 2 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — Create REFERENCE.md (consolidate FRAMEWORK.md + ARCHITECTURE.md + unique content)
+- [ ] 02-02-PLAN.md — Simplify README.md + delete redundant docs (SETUP, QUICKSTART, ARCHITECTURE, FRAMEWORK, MIGRATION)
 
 **Requirements:**
 - DOC-01: Create REFERENCE.md (from FRAMEWORK.md + ARCHITECTURE.md)
@@ -114,14 +120,14 @@ Plans:
 
 ```
 Phase 1: Critical Fixes
-    ↓
+    |
 Phase 2: Documentation Restructure
-    ↓
+    |
 Phase 3: Example Workflows
-    ↓
+    |
 Phase 4: Polish
-    ↓
-✓ Ready for release
+    |
+Ready for release
 ```
 
 ---
@@ -135,4 +141,4 @@ Phase 4: Polish
 
 ---
 *Roadmap created: 2025-01-23*
-*Last updated: 2025-01-23*
+*Last updated: 2026-01-23*
