@@ -65,9 +65,9 @@ You talk to an AI. It builds workflows. Those workflows get saved so you never r
 
 | Component | Purpose | You Need It Because |
 |-----------|---------|---------------------|
-| `AGENTS.md` | AI instructions | The AI reads this to know how to operate |
-| `CLAUDE.md` | Mirror of AGENTS.md | Claude Code looks for this filename |
-| `GEMINI.md` | Mirror of AGENTS.md | Gemini looks for this filename |
+| `CLAUDE.md` | AI instructions (source of truth) | The AI reads this to know how to operate |
+| `AGENTS.md` | Mirror of CLAUDE.md | Generic tools look for this filename |
+| `GEMINI.md` | Mirror of CLAUDE.md | Gemini looks for this filename |
 | `directives/` | Workflow SOPs | Where your saved workflows live |
 | `execution/` | Python scripts | Where the actual code lives |
 | `.tmp/` | Temp files | Processing artifacts (gitignored) |
@@ -92,8 +92,8 @@ You talk to an AI. It builds workflows. Those workflows get saved so you never r
 
 ```
 your-project/
-├── AGENTS.md              # AI instructions (REQUIRED)
-├── CLAUDE.md              # Mirror (REQUIRED)
+├── CLAUDE.md              # AI instructions (REQUIRED, source of truth)
+├── AGENTS.md              # Mirror (REQUIRED)
 ├── GEMINI.md              # Mirror (REQUIRED)
 ├── directives/            # Your workflows (REQUIRED)
 │   └── [workflow].md
@@ -109,8 +109,8 @@ your-project/
 
 ```
 your-project/
-├── AGENTS.md              # AI instructions (source of truth)
-├── CLAUDE.md              # Mirror
+├── CLAUDE.md              # AI instructions (source of truth)
+├── AGENTS.md              # Mirror
 ├── GEMINI.md              # Mirror
 ├── FRAMEWORK.md           # Deep documentation
 ├── directives/
@@ -200,8 +200,8 @@ Which approach? [A/B/C/test all]
                       ▼
     ┌─────────────────────────────────────┐
     │                                     │
-    │   4. AI updates AGENTS.md           │
-    │      + syncs CLAUDE.md, GEMINI.md   │
+    │   4. AI updates CLAUDE.md           │
+    │      + syncs AGENTS.md, GEMINI.md   │
     │                                     │
     └─────────────────┬───────────────────┘
                       │

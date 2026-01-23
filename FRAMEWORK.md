@@ -51,13 +51,13 @@ The framework maintains three identical agent instruction files:
 
 | File | Purpose | Compatibility |
 |------|---------|---------------|
-| `AGENTS.md` | Source of truth | Generic, Cursor, others |
-| `CLAUDE.md` | Mirror | Claude Code |
+| `CLAUDE.md` | Source of truth | Claude Code |
+| `AGENTS.md` | Mirror | Generic, Cursor, others |
 | `GEMINI.md` | Mirror | Google Gemini |
 
 **Why three files?** Different AI tools look for different filenames. Having all three ensures the instructions load regardless of which tool you use.
 
-**Source of truth:** `AGENTS.md` is always the canonical version. Edits go there first, then sync to others.
+**Source of truth:** `CLAUDE.md` is always the canonical version. Edits go there first, then sync to others.
 
 ### Synchronization
 
@@ -65,7 +65,7 @@ The framework maintains three identical agent instruction files:
 # Check sync status
 python execution/sync_agent_files.py --check
 
-# Sync all files from AGENTS.md
+# Sync all files from CLAUDE.md
 python execution/sync_agent_files.py --sync
 
 # Sync with backups (recommended)
@@ -82,8 +82,8 @@ The agent is expected to improve its own instructions when it learns something u
 1. **Identify** — What behavior should change framework-wide?
 2. **Draft** — Write the specific edit
 3. **Approve** — Show user, get explicit confirmation (REQUIRED)
-4. **Apply** — Edit AGENTS.md
-5. **Sync** — Run sync script to update CLAUDE.md and GEMINI.md
+4. **Apply** — Edit CLAUDE.md
+5. **Sync** — Run sync script to update AGENTS.md and GEMINI.md
 6. **Version** — Bump DOE-VERSION if significant change
 
 **Critical:** The agent cannot modify its own instructions without user approval. This prevents runaway self-modification.

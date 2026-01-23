@@ -72,8 +72,8 @@ See `MIGRATION.md` for details.
 
 ```
 your-project/
-├── AGENTS.md              # AI instructions (source of truth)
-├── CLAUDE.md              # Mirror for Claude Code
+├── CLAUDE.md              # AI instructions (source of truth)
+├── AGENTS.md              # Mirror for generic tools
 ├── GEMINI.md              # Mirror for Gemini
 ├── directives/            # Your workflows
 ├── execution/             # Your scripts
@@ -130,8 +130,8 @@ The AI can propose improvements to how it operates:
 
 | File | What It Does |
 |------|--------------|
-| `AGENTS.md` | Instructions the AI reads |
-| `sync_agent_files.py` | Keeps AGENTS/CLAUDE/GEMINI identical |
+| `CLAUDE.md` | Instructions the AI reads (source of truth) |
+| `sync_agent_files.py` | Keeps CLAUDE/AGENTS/GEMINI identical |
 | `directives/_TEMPLATE.md` | Starting point for new workflows |
 | `execution/_TEMPLATE.py` | Starting point for new scripts |
 
