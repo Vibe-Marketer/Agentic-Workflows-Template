@@ -79,6 +79,8 @@ your-project/
 ## Learn More
 
 - **[REFERENCE.md](REFERENCE.md)** - Full documentation (architecture, error handling, advanced features)
+- **[directives/csv_to_json.md](directives/csv_to_json.md)** - Example: Convert CSV files to JSON (no API needed)
+- **[directives/weather_lookup.md](directives/weather_lookup.md)** - Example: Look up weather via API (shows dotenv pattern)
 - **[directives/_TEMPLATE.md](directives/_TEMPLATE.md)** - Template for new workflows
 - **[execution/_TEMPLATE.py](execution/_TEMPLATE.py)** - Template for new scripts
 
