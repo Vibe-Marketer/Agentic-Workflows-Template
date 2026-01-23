@@ -397,16 +397,30 @@ def add_learning(learning: str, create_backups: bool = False, source_file: str |
     # Look for the section and find its end
     sections = source_content.split('\n## ')
     modified_content = None
-    
+
     for i, section in enumerate(sections):
-        if section.startswith('Remember') or section.startswith('\n## Remember'):
-            # Find the last line of the numbered list
+        if section.startswith('Remember'):
+            # Find the last line of the numbered list or the comment line
             lines = section.split('\n')
-            insert_index = 0
+            insert_index = None
+
+            # Find insertion point: after last numbered item, or after comment if no items
             for j, line in enumerate(lines):
                 if re.match(r'^\d+\.', line):
                     insert_index = j + 1
-            
+                elif insert_index is None and line.strip().startswith('<!--') and 'add-learning' in line:
+                    # Insert after the comment line if no numbered items found yet
+                    insert_index = j + 1
+
+            # Fallback: insert after the header line if nothing else found
+            if insert_index is None:
+                insert_index = 1
+
+            # Ensure blank line before first item if inserting right after comment
+            if insert_index > 0 and not lines[insert_index - 1].strip() == '':
+                lines.insert(insert_index, '')
+                insert_index += 1
+
             # Insert the new learning
             lines.insert(insert_index, new_item.rstrip())
             sections[i] = '\n'.join(lines)

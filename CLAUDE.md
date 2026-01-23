@@ -137,4 +137,6 @@ Be pragmatic. Be reliable. Self-improve.
 
 ## Remember
 
-<!-- Learnings added via: python execution/sync_agent_files.py --add-learning "text" --backup --source CLAUDE.md -->
+<!-- Learnings added via: python execution/sync_agent_files.py --add-learning "text" -->
+
+1. **Remember** — section parsing fixed in sync script
