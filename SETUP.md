@@ -9,7 +9,7 @@ Welcome! This guide will walk you through setting up your Agentic Workflows envi
 
 You'll need:
 - [ ] An AI coding tool (Claude Code, Cursor, or similar)
-- [ ] Python 3.8+ installed
+- [ ] Python 3.10+ installed
 - [ ] At least one AI API key (Anthropic recommended)
 
 ---
