@@ -3,11 +3,11 @@
 ## Current Position
 
 Phase: 3 of 4 (Example Workflows)
-Plan: Ready to plan
-Status: Phase 2 complete, ready for Phase 3
-Last activity: 2026-01-23 — Phase 2 (Documentation Restructure) verified and complete
+Plan: 1 of 2 complete
+Status: In progress - Plan 01 (CSV to JSON) complete
+Last activity: 2026-01-23 — Completed 03-01-PLAN.md (CSV to JSON converter)
 
-Progress: ██████████░░░░░░░░░░ 50% (2/4 phases complete)
+Progress: ████████████░░░░░░░░ 60% (2.5/4 phases complete)
 
 ## Project Reference
 
@@ -32,6 +32,8 @@ See: .planning/PROJECT.md (updated 2025-01-23)
 | D8 | 02-01 | Setup content reserved for README, not REFERENCE.md | 2026-01-23 |
 | D9 | 02-02 | Getting Started presents template/fork/clone options, template first | 2026-01-23 |
 | D10 | 02-02 | FRAMEWORK.md changelog ref moved to directive's own Changelog | 2026-01-23 |
+| D11 | 03-01 | File utility example uses standard library only (no external deps) | 2026-01-23 |
+| D12 | 03-01 | Output to stdout by default, file via --output flag | 2026-01-23 |
 
 ### Phase 1 Completed ✓
 
@@ -49,6 +51,12 @@ Documentation restructure complete:
 3. ✅ 5 redundant docs deleted: SETUP.md, QUICKSTART.md, ARCHITECTURE.md, FRAMEWORK.md, MIGRATION.md
 4. ✅ Only 5 markdown files in root: AGENTS.md, CLAUDE.md, GEMINI.md, README.md, REFERENCE.md
 
+### Phase 3 In Progress
+
+Example workflows:
+1. ✅ Plan 01: CSV to JSON converter (file utility, no API, demonstrates directive + script pattern)
+2. ⬜ Plan 02: Weather lookup (API example, demonstrates dotenv + environment variable pattern)
+
 ### Remaining Issues (Phase 4)
 - `.gitignore` doesn't preserve `.tmp/.gitkeep`
 - Cost tracking env vars defined but unused
@@ -60,5 +68,5 @@ None currently.
 ## Session Continuity
 
 Last session: 2026-01-23
-Stopped at: Phase 2 complete
+Stopped at: Completed 03-01-PLAN.md
 Resume file: None
