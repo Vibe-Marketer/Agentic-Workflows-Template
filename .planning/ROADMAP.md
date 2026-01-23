@@ -11,7 +11,7 @@
 |-------|------|------|--------------|--------|
 | 1 | Critical Fixes | Make existing functionality work correctly | FIX-01 through FIX-05 | ✓ Complete |
 | 2 | Documentation Restructure | Consolidate 7 docs into 3 focused docs | DOC-01 through DOC-08 | ✓ Complete |
-| 3 | Example Workflows | Provide working examples to learn from | EX-01, EX-02 | Pending |
+| 3 | Example Workflows | Provide working examples to learn from | EX-01, EX-02 | ✓ Complete |
 | 4 | Polish | Final cleanup and verification | POL-01 through POL-04 | Pending |
 
 ---
@@ -84,7 +84,7 @@ Plans:
 Plans:
 - [x] 03-01-PLAN.md — CSV to JSON file utility (no external API)
 - [x] 03-02-PLAN.md — Weather lookup API workflow (demonstrates dotenv + requests pattern)
-- [ ] 03-03-PLAN.md — Add example workflow references to README.md (gap closure)
+- [x] 03-03-PLAN.md — Add example workflow references to README.md (gap closure)
 
 **Requirements:**
 - EX-01: Simple file utility workflow (no external API)
@@ -148,4 +148,4 @@ Ready for release
 
 ---
 *Roadmap created: 2025-01-23*
-*Last updated: 2026-01-23 (Phase 2 complete)*
+*Last updated: 2026-01-23 (Phase 3 complete)*

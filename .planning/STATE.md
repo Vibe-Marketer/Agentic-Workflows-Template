@@ -2,12 +2,12 @@
 
 ## Current Position
 
-Phase: 3 of 4 (Example Workflows)
-Plan: 2 of 2 complete
+Phase: 4 of 4 (Polish)
+Plan: 0 of ? (not yet planned)
 Status: Phase 3 complete, ready for Phase 4
-Last activity: 2026-01-23 — Completed 03-02-PLAN.md (Weather Lookup)
+Last activity: 2026-01-23 — Completed Phase 3 (Example Workflows)
 
-Progress: ███████████████░░░░░ 75% (3/4 phases complete)
+Progress: ████████████████████░ 75% (3/4 phases complete)
 
 ## Project Reference
 
@@ -36,6 +36,7 @@ See: .planning/PROJECT.md (updated 2025-01-23)
 | D12 | 03-01 | Output to stdout by default, file via --output flag | 2026-01-23 |
 | D13 | 03-02 | Validate API key at startup before making request (cleaner UX) | 2026-01-23 |
 | D14 | 03-02 | Import requests after validation to show pattern clearly | 2026-01-23 |
+| D15 | 03-03 | Example links placed after REFERENCE.md, before templates in Learn More | 2026-01-23 |
 
 ### Phase 1 Completed
 
@@ -55,12 +56,12 @@ Documentation restructure complete:
 
 ### Phase 3 Completed
 
-Example workflows:
+Example workflows complete and verified:
 1. Plan 01: CSV to JSON converter (file utility, no API, demonstrates directive + script pattern)
 2. Plan 02: Weather lookup (API example, demonstrates dotenv + environment variable pattern)
-   - directives/weather_lookup.md with API key instructions
-   - execution/weather_lookup.py with graceful error handling
-   - .env.example and requirements.txt updated with WEATHER_API_KEY and requests
+3. Plan 03: README references (gap closure — added example links to Learn More section)
+
+All 8/8 must-haves verified. Both examples functional with matching version tags.
 
 ### Remaining Issues (Phase 4)
 - `.gitignore` doesn't preserve `.tmp/.gitkeep`
@@ -73,5 +74,5 @@ None currently.
 ## Session Continuity
 
 Last session: 2026-01-23
-Stopped at: Completed 03-02-PLAN.md
+Stopped at: Completed Phase 3 verification
 Resume file: None
