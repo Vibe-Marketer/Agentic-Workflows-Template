@@ -9,7 +9,7 @@
 
 | Phase | Name | Goal | Requirements | Status |
 |-------|------|------|--------------|--------|
-| 1 | Critical Fixes | Make existing functionality work correctly | FIX-01 through FIX-05 | Planned |
+| 1 | Critical Fixes | Make existing functionality work correctly | FIX-01 through FIX-05 | ✓ Complete |
 | 2 | Documentation Restructure | Consolidate 7 docs into 3 focused docs | DOC-01 through DOC-08 | Planned |
 | 3 | Example Workflows | Provide working examples to learn from | EX-01, EX-02 | Pending |
 | 4 | Polish | Final cleanup and verification | POL-01 through POL-04 | Pending |
@@ -23,8 +23,8 @@
 **Plans:** 2 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Add Remember section + create requirements.txt
-- [ ] 01-02-PLAN.md — Update docs for canonical source + Python version
+- [x] 01-01-PLAN.md — Add Remember section + create requirements.txt
+- [x] 01-02-PLAN.md — Update docs for canonical source + Python version
 
 **Requirements:**
 - FIX-01: Add `## Remember` section to CLAUDE.md
@@ -141,4 +141,4 @@ Ready for release
 
 ---
 *Roadmap created: 2025-01-23*
-*Last updated: 2026-01-23*
+*Last updated: 2026-01-23 (Phase 1 complete)*
