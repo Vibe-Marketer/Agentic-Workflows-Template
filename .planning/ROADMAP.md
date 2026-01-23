@@ -79,6 +79,12 @@ Plans:
 
 **Goal:** Provide two working examples that demonstrate the pattern without requiring special setup.
 
+**Plans:** 2 plans
+
+Plans:
+- [ ] 03-01-PLAN.md — CSV to JSON file utility (no external API)
+- [ ] 03-02-PLAN.md — Weather lookup API workflow (demonstrates dotenv + requests pattern)
+
 **Requirements:**
 - EX-01: Simple file utility workflow (no external API)
 - EX-02: Simple API workflow (demonstrates API key pattern)
