@@ -136,7 +136,7 @@ The agent should consider updating its own instructions when:
 4. Apply edit to AGENTS.md
 5. Run sync script
 6. Bump version if significant
-7. Log the change in FRAMEWORK.md changelog
+7. Log the change in this directive's Changelog section
 ```
 
 **CRITICAL:** Agent instruction changes ALWAYS require user approval. The agent cannot modify its own instructions without confirmation.
