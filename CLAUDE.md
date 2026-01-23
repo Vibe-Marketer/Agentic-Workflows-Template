@@ -132,3 +132,11 @@ When you learn something that applies to ALL workflows:
 6. **Improve these instructions** — When you learn something universal, propose adding it
 
 Be pragmatic. Be reliable. Self-improve.
+
+---
+
+## Remember
+
+<!-- Learnings added via: python execution/sync_agent_files.py --add-learning "text" -->
+
+1. **Test** — learning for verification
